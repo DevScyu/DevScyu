@@ -26,7 +26,8 @@ i'm based in the uk and have been writing code since 2015.
 **[lilypad](https://lilypad.gg)**: a pterodactyl hosting platform with custom billing and automated provisioning.<br>
 <samp>developer · typescript · pterodactyl</samp>
 
-<samp>also: contributing to [calcite](https://github.com/ellipog/calcite) · building a pokémon tcg tournament tool</samp>
+<samp>also building: [calm-coop](https://github.com/DevScyu/calm-coop), a fork of the slime rancher multiplayer mod · a pokémon tcg tournament tool</samp><br>
+<samp>contributing to: [calcite](https://github.com/ellipog/calcite)</samp>
 
 ### stack
 
