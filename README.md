@@ -26,7 +26,7 @@ i'm based in the uk and have been writing code since 2015.
 **[lilypad](https://lilypad.gg)**: a pterodactyl hosting platform with custom billing and automated provisioning.<br>
 <samp>developer · typescript · pterodactyl</samp>
 
-<samp>also building: [mcdev-mcp](https://github.com/use-ai-for-mc/mcdev-mcp) · [calcite](https://github.com/ellipog/calcite) · a pokémon tcg tournament tool</samp>
+<samp>also: contributing to [calcite](https://github.com/ellipog/calcite) · building a pokémon tcg tournament tool</samp>
 
 ### stack
 
