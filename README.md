@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-i build minecraft mods and plugins, hosting platforms and the web apps around them.
+i build minecraft plugins, mods and web apps, and run the servers behind them.
 i founded [wynntils](https://github.com/Wynntils/Wynntils) in 2017 and still work on it, and i keep the servers running at [mineinabyss](https://github.com/MineInAbyss).
 i'm based in the uk and have been writing code since 2015.
 
